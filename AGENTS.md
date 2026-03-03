@@ -16,7 +16,7 @@
 - `docker run -p 8080:8080 hapiproject/hapi:latest`: Compare against the upstream binary distribution.
 
 ## Coding Style & Naming Conventions
-- Target Java 17, four-space indents, alphabetized imports, no wildcards.
+- Target Java 21, four-space indents, alphabetized imports, no wildcards.
 - Keep code under `ca.uhn.fhir.jpa.starter` and mirror packages in tests.
 - Prefer descriptive class suffixes (`*Provider`, `*Service`, `*Config`) and constructor injection with `final` collaborators.
 - YAML keys stay kebab-case; JSON fixtures use lower_snake_case filenames.
