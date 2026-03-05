@@ -8,12 +8,12 @@ dist: trusty
 
 language: java
 jdk:
-    - openjdk11
+    - openjdk21
    #- oraclejdk9
 
 env:
   global:
-    - MAVEN_OPTS="-Xmx10244M -Xss128M -XX:MetaspaceSize=512M -XX:MaxMetaspaceSize=1024M -XX:+CMSClassUnloadingEnabled -XX:+UseConcMarkSweepGC"
+    - MAVEN_OPTS="-Xmx10244M -Xss128M -XX:MetaspaceSize=512M -XX:MaxMetaspaceSize=1024M -XX:+UseG1GC"
 
 cache:
   directories:
